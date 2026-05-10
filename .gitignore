@@ -55,3 +55,15 @@ CodeCoverage/
 *.VisualState.xml
 TestResult.xml
 nunit-*.xml
+
+# Ignore Microsoft Office files and related temporary files
+*.docx
+*.doc
+*.docm
+*.xlsx
+*.xls
+*.xlsm
+*.pptx
+*.ppt
+*.pptm
+# Already covered: temporary Office files starting with ~$ (e.g. ~$file.docx)
